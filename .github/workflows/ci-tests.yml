@@ -32,7 +32,7 @@ jobs:
           python-version: '3.9'
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip setuptools
+          python -m pip install --upgrade pip "setuptools<70.0.0"
           pip install -r requirements/ci-requirements.txt
       - name: Run Tests
         run: pytest --ignore=tests/webapi/
